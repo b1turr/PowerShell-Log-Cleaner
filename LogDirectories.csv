@@ -1,0 +1,4 @@
+DirectoryPath,FileName,KeepForDays
+C:\Logs\AppLogs,Log,30
+C:\Logs\IIS,W3SVC,60
+C:\Temp\Backups,Backup,7
